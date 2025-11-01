@@ -1,0 +1,29 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.SobrePage"
+             Title="Sobre o App">
+
+    <ScrollView Padding="20">
+        <VerticalStackLayout Spacing="15"
+                             Background="AntiqueWhite">
+
+            <Label Text="Nome do App: MauiAppHotel"
+                   FontAttributes="Bold"
+                   FontSize="Title"/>
+
+            <Label Text="Versão: 1.0.0"
+                   FontSize="Body"/>
+
+            <Label Text="Descrição: Este aplicativo é um sistema de reserva de hospedagem desenvolvido usando .NET MAUI. 
+Desenvolvido nas aulas de DSII do Professor Jussimar"
+                   FontSize="Body"/>
+
+            <Label Text="Desenvolvido por: Renato"
+                   FontSize="Body"/>
+
+            <Label Text="Equipe: Turma ESF- Desenvolvimento de Sistemas - EADTEC 2025"
+                   FontSize="Body"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
